@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP - Guide Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🚀 GuideWebDev</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="html-css.html">HTML/CSS</a></li>
+                <li><a href="php.html" class="active">PHP</a></li>
+                <li><a href="git.html">Git</a></li>
+                <li><a href="hebergement.html">Hébergement</a></li>
+                <li><a href="ia.html">🤖 IA</a></li>
+                <li><a href="securite.html" class="danger-link">🔴 Sécurité</a></li>
+                <li><a href="seo.html">SEO</a></li>
+                <li><a href="prix.html">💰 Prix</a></li>
+                <li><a href="exemples.html">📸 Exemples</a></li>
+                <li><a href="contact.html">📱 Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Accueil</a> <span>›</span> PHP
+    </div>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>🐘 PHP - Le Langage Serveur</h1>
+        <p>Le langage qui permet de créer des formulaires dynamiques et de traiter les données</p>
+    </header>
+
+    <main class="container">
+        <!-- Introduction -->
+        <section class="content-section">
+            <h2>1. Qu'est-ce que PHP ?</h2>
+            <p><strong>PHP</strong> (PHP: Hypertext Preprocessor) est un langage de programmation qui <strong>tourne sur le serveur</strong>, pas dans le navigateur.</p>
+            
+            <div class="info-box">
+                <h4>💡 Différence importante</h4>
+                <ul>
+                    <li><strong>HTML/CSS</strong> = s'exécute dans le navigateur (coté client)</li>
+                    <li><strong>PHP</strong> = s'exécute sur le serveur AVANT d'envoyer la page</li>
+                </ul>
+            </div>
+
+            <h3>Avantages de PHP :</h3>
+            <ul class="success-list">
+                <li>✅ Gratuit et open source</li>
+                <li>✅ Fonctionne très bien avec les bases de données (MySQL)</li>
+                <li>✅ Facile à apprendre pour les débutants</li>
+                <li>✅ Presque TOUS les hébergeurs le supportent</li>
+                <li>✅ Parfait pour les sites vitrines (formulaires, emails)</li>
+            </ul>
+
+            <h3>Inconvénients :</h3>
+            <ul class="danger-list">
+                <li>❌ Le code source est visible sur le serveur (donc attention aux secrets!)</li>
+                <li>❌ Peut être vulnérable si mal codé (voir section Sécurité!)</li>
+            </ul>
+        </section>
+
+        <!-- Premier script PHP -->
+        <section class="content-section">
+            <h2>2. Mon Premier Script PHP</h2>
+            <p>Un fichier PHP commence par <code>&lt;?php</code> et finit par <code>?&gt;</code></p>
+            
+            <div class="code-block">
+                <pre><code>&lt;?php
+// Ceci est un commentaire
+echo "Bonjour le monde!";
+?&gt;
+
+&lt;!-- Ce code affiche "Bonjour le monde!" dans la page --&gt;</code></pre>
+            </div>
+
+            <h3>Les variables :</h3>
+            <div class="code-block">
+                <pre><code>&lt;?php
+$nom = "Dupont";        // Chaîne de caractères
+$age = 25;             // Nombre entier
+$prix = 19.99;         // Nombre décimal
+$estClient = true;     // Booléen (true/false)
+
+// Afficher une variable
+echo "Bonjour " . $nom;
+echo "Vous avez " . $age . " ans";
+?&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Formulaire de contact -->
+        <section class="content-section">
+            <h2>3. Formulaire de Contact PHP</h2>
+            <p>C'est l'utilisation la plus courante de PHP sur un site vitrine.</p>
+            
+            <h3>3.1 Le formulaire HTML :</h3>
+            <div class="code-block">
+                <pre><code>&lt;!-- contact.html --&gt;
+&lt;form method="POST" action="contact.php"&gt;
+    &lt;label for="nom"&gt;Nom:&lt;/label&gt;
+    &lt;input type="text" id="nom" name="nom" required&gt;
+    
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+    
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" name="message" required&gt;&lt;/textarea&gt;
+    
+    &lt;button type="submit"&gt;Envoyer&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            </div>
+
+            <h3>3.2 Le traitement PHP :</h3>
+            <div class="code-block">
+                <pre><code>&lt;?php
+// contact.php
+
+// Vérifier si le formulaire est soumis
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    
+    // Récupérer les données et les SÉCURISER
+    $nom = htmlspecialchars($_POST["nom"]);
+    $email = htmlspecialchars($_POST["email"]);
+    $message = htmlspecialchars($_POST["message"]);
+    
+    // Valider l'email
+    if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        echo "Merci " . $nom . "! Votre message a été envoyé.";
+        // Ici: envoyer真正的 email
+    } else {
+        echo "Erreur: Email invalide.";
+    }
+}
+?&gt;</code></pre>
+            </div>
+
+            <div class="danger-box">
+                <h4>🚨 TRÈS IMPORTANT - SÉCURITÉ !</h4>
+                <ul>
+                    <li><code>htmlspecialchars()</code> = Empêche les attaques XSS</li>
+                    <li><strong>TOUJOURS</strong> utiliser cette fonction sur les données utilisateur!</li>
+                    <li>Sinon, un pirate peut injecter du code malveillant!</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Structure de fichiers -->
+        <section class="content-section">
+            <h2>4. Structure d'un Site PHP</h2>
+            <p>Pour éviter de répéter le header et le footer sur chaque page :</p>
+            
+            <div class="code-block">
+                <pre><code>mon-site/
+├── index.php              (page d'accueil)
+├── contact.php            (formulaire de contact)
+├── includes/
+│   ├── header.php        (en-tête commun)
+│   ├── footer.php        (pied de page commun)
+│   └── config.php        (configuration)
+├── css/
+│   └── style.css
+├── images/
+└── .htaccess             (règles du serveur)</code></pre>
+            </div>
+
+            <h3>header.php :</h3>
+            <div class="code-block">
+                <pre><code>&lt;?php // header.php ?&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;&lt;?php echo $pageTitle; ?&gt;&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;nav&gt;
+            &lt;a href="index.php"&gt;Accueil&lt;/a&gt;
+            &lt;a href="contact.php"&gt;Contact&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    &lt;main&gt;</code></pre>
+            </div>
+
+            <h3>footer.php :</h3>
+            <div class="code-block">
+                <pre><code>&lt;?php // footer.php ?&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;© 2024 Mon Entreprise&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+
+            <h3>index.php :</h3>
+            <div class="code-block">
+                <pre><code>&lt;?php
+$pageTitle = "Accueil - Mon Site";
+include 'includes/header.php';
+?&gt;
+
+&lt;section&gt;
+    &lt;h1&gt;Bienvenue sur mon site!&lt;/h1&gt;
+    &lt;p&gt;Ceci est la page d'accueil.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;?php include 'includes/footer.php'; ?&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Envoyer un email -->
+        <section class="content-section">
+            <h2>5. Envoyer un Email</h2>
+            <p>Voici comment envoyer un email en PHP :</p>
+            
+            <div class="code-block">
+                <pre><code>&lt;?php
+$to = "monemail@mondomaine.fr";
+$subject = "Nouveau message depuis le site";
+$message = "Nom: " . $_POST['nom'] . "\n";
+$message .= "Email: " . $_POST['email'] . "\n";
+$message .= "Message: " . $_POST['message'];
+
+// En-têtes pour un email propre
+$headers = "From: noreply@mondomaine.fr\r\n";
+$headers .= "Reply-To: " . $_POST['email'] . "\r\n";
+$headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
+
+// Envoyer l'email
+if(mail($to, $subject, $message, $headers)) {
+    echo "Message envoyé avec succès!";
+} else {
+    echo "Erreur lors de l'envoi.";
+}
+?&gt;</code></pre>
+            </div>
+
+            <div class="warning-box">
+                <h4>⚠️ Note importante</h4>
+                <p>La fonction <code>mail()</code> native de PHP est parfois bloquée par les hébergeurs. Il est souvent préférable d'utiliser une bibliothèque comme <strong>PHPMailer</strong> pour plus de fiabilité.</p>
+            </div>
+        </section>
+
+        <!-- Exercice -->
+        <section class="content-section">
+            <h2>6. Exercice Pratique</h2>
+            <p><strong>Objectif :</strong> Créer un formulaire de contact complet</p>
+            
+            <div class="success-box">
+                <h4>✅ Étapes :</h4>
+                <ol>
+                    <li>Créer un fichier <code>contact.php</code></li>
+                    <li>Créer le formulaire HTML</li>
+                    <li>Ajouter le traitement PHP avec <code>htmlspecialchars()</code></li>
+                    <li>Valider l'email avec <code>filter_var()</code></li>
+                    <li>Afficher un message de succès ou d'erreur</li>
+                    <li>Tester en local (XAMPP/WAMP) ou sur un hébergeur</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="page-nav">
+            <a href="html-css.html">← HTML & CSS</a>
+            <a href="git.html">Git - Le versionnement →</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Guide Web Dev</h3>
+                <p>Un guide complet pour apprendre à créer et vendre des sites vitrines.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="html-css.html">HTML/CSS</a></li>
+                    <li><a href="php.html">PHP</a></li>
+                    <li><a href="securite.html">Sécurité</a></li>
+                    <li><a href="prix.html">Prix</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Une question ? N'hésite pas !</p>
+                <a href="contact.html" class="btn btn-small">Me Contacter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Guide Web Dev</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

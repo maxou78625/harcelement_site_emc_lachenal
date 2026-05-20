@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO - Guide Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🚀 GuideWebDev</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="html-css.html">HTML/CSS</a></li>
+                <li><a href="php.html">PHP</a></li>
+                <li><a href="git.html">Git</a></li>
+                <li><a href="hebergement.html">Hébergement</a></li>
+                <li><a href="ia.html">🤖 IA</a></li>
+                <li><a href="securite.html" class="danger-link">🔴 Sécurité</a></li>
+                <li><a href="seo.html" class="active">SEO</a></li>
+                <li><a href="prix.html">💰 Prix</a></li>
+                <li><a href="exemples.html">📸 Exemples</a></li>
+                <li><a href="contact.html">📱 Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Accueil</a> <span>›</span> SEO
+    </div>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>🔍 SEO - Être Trouvé sur Google</h1>
+        <p>Comment optimiser votre site pour être trouvé par vos clients potentiels</p>
+    </header>
+
+    <main class="container">
+        <!-- Introduction -->
+        <section class="content-section">
+            <h2>1. Qu'est-ce que le SEO ?</h2>
+            <p><strong>SEO</strong> = Search Engine Optimization. C'est l'art d'être <strong>BIEN PLACÉ</strong> sur Google.</p>
+            
+            <div class="info-box">
+                <h4>💡 Pourquoi important ?</h4>
+                <p><strong>Plus vous êtes bien placé,_plus vous avez de clients!</strong></p>
+            </div>
+
+            <div class="code-block">
+                <pre><code>Recherche Google: "plombier paris"
+    │
+    ▼
+┌────────────────────────────────────┐
+│ 1. Site A (publicité)              │ ← Tu paies
+│ 2. Site B (SEO meilleur)          │ ← C'est là qu'on veut être!
+│ 3. Site C (SEO moyen)           │
+│ 4. Site D (pas de SEO)          │ ← Personne ne voit
+└────────────────────────────────────┘</code></pre>
+            </div>
+        </section>
+
+        <!-- Les points clés -->
+        <section class="content-section">
+            <h2>2. Les Points Clés du SEO</h2>
+            
+            <h3>2.1 Le TITRE de la page :</h3>
+            <div class="code-block">
+                <pre><code>&lt;title&gt;Mon Entreprise - Services de Plomberie à Paris&lt;/title&gt;
+
+&lt;!-- Le titre doit contenir le mot-clé principal! --&gt;</code></pre>
+            </div>
+
+            <h3>2.2 La MÉTA description :</h3>
+            <div class="code-block">
+                <pre><code>&lt;meta name="description" content="Spécialiste en plomberie à Paris.
+Dépannage rapide 7j/7, devis gratuit. Appelez-nous!"&gt;
+
+&lt;!-- C'est ce qui s'affiche dans Google --&gt;</code></pre>
+            </div>
+
+            <h3>2.3 Les HEADERS (H1, H2, H3...) :</h3>
+            <div class="code-block">
+                <pre><code>&lt;h1&gt;Plombier Professionnel à Paris&lt;/h1&gt;
+&lt;h2&gt;Mes Services&lt;/h2&gt;
+&lt;h2&gt;Dépannage Urgent&lt;/h2&gt;
+&lt;h2&gt;Installation&lt;/h2&gt;
+&lt;h3&gt;Salle de bain&lt;/h3&gt;
+&lt;h3&gt;Cuisine&lt;/h3&gt;</code></pre>
+            </div>
+
+            <h3>2.4 Le contenu TEXTUEL :</h3>
+            <div class="warning-box">
+                <h4>⚠️ Important</h4>
+                <p>Google <strong>l-lit le texte</strong> pour comprendre votre page. Écrivez du <strong>VRAI contenu</strong> (pas que des images!).</p>
+            </div>
+
+            <h3>2.5 Les Images optimisées :</h3>
+            <div class="code-block">
+                <pre><code>&lt;img src="plombier-paris.jpg" 
+     alt="Plombier professionnel à Paris" 
+     title="Mon plombier"&gt;
+
+&lt;!-- L'attribut alt est OBLIGATOIRE pour le SEO! --&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- SEO technique -->
+        <section class="content-section">
+            <h2>3. SEO Technique</h2>
+            
+            <h3>3.1 Responsive (Mobile) :</h3>
+            <div class="code-block">
+                <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+
+&lt;!-- Indispensable pour le SEO mobile! --&gt;</code></pre>
+            </div>
+
+            <h3>3.2 Vitesse du site :</h3>
+            <ul>
+                <li>Optimiser les images (compression)</li>
+                <li>Minifier le CSS/JS</li>
+                <li>Utiliser un CDN</li>
+                <li>Cache navigateur</li>
+            </ul>
+
+            <h3>3.3 HTTPS :</h3>
+            <div class="success-box">
+                <h4>✅ Google privilégie les sites HTTPS!</h3>
+            </div>
+        </section>
+
+        <!-- Google Search Console -->
+        <section class="content-section">
+            <h2>4. Google Search Console</h2>
+            <p>C'est l'outil gratuit de Google pour voir comment il indexe votre site.</p>
+            
+            <h3>Comment l'utiliser :</h3>
+            <ol>
+                <li>Va sur <strong>search.google.com/search-console</strong></li>
+                <li>Ajoute ton domaine</li>
+                <li>Vérifie la propriété (DNS ou fichier HTML)</li>
+                <li>Explore ton site</li>
+                <li>Corrige les erreurs</li>
+            </ol>
+        </section>
+
+        <!-- Checker son SEO -->
+        <section class="content-section">
+            <h2>5. Outils pour Checker Son SEO</h2>
+            
+            <table>
+                <tr>
+                    <th>Outil</th>
+                    <th>Usage</th>
+                </tr>
+                <tr>
+                    <td><strong>Google Search Console</strong></td>
+                    <td>Indexation, mots-clés</td>
+                </tr>
+                <tr>
+                    <td><strong>PageSpeed Insights</strong></td>
+                    <td>Vitesse du site</td>
+                </tr>
+                <tr>
+                    <td><strong>Google Analytics</strong></td>
+                    <td>Statistiques</td>
+                </tr>
+                <tr>
+                    <td><strong>Schema.org</strong></td>
+                    <td>Données structurées</td>
+                </tr>
+                <tr>
+                    <td><strong>Screaming Frog</strong></td>
+                    <td>Audit complet</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Exemples concrets -->
+        <section class="content-section">
+            <h2>6. Exemple Pratique</h2>
+            <p>Voici un exemple de code optimisé pour le SEO :</p>
+            
+            <div class="code-block">
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    
+    &lt;!-- META TITLE - TRÈS IMPORTANT! --&gt;
+    &lt;title&gt;Plombier Paris 75 - Dépannage 7j/7 | Entreprise Dupon&lt;/title&gt;
+    
+    &lt;!-- META DESCRIPTION - appears dans Google --&gt;
+    &lt;meta name="description" content="Plombier professionnel à Paris.
+Dépannage rapide, installation, entretien. Devis gratuit.
+Disponible 7j/7. Appelez-nous!"&gt;
+    
+    &lt;!-- MOTS-CLÉS (pas trop!) --&gt;
+    &lt;meta name="keywords" content="plombier paris, depannageplomberie, installation salle de bain"&gt;
+    
+    &lt;link rel="canonical" href="https://monsite.fr/"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- UN SEUL H1 PAR PAGE! --&gt;
+    &lt;h1&gt;Plombier Professionnel à Paris&lt;/h1&gt;
+    
+    &lt;section&gt;
+        &lt;h2&gt;Nos Services&lt;/h2&gt;
+        &lt;p&gt;Nous proposons des services de plomberie...
+        &lt;/p&gt;
+    &lt;/section&gt;
+    
+    &lt;section&gt;
+        &lt;h2&gt;Dépannage&lt;/h2&gt;
+        &lt;p&gt;Disponible 7j/7 pour vos urgences...
+        &lt;/p&gt;
+    &lt;/section&gt;
+    
+    &lt;img src="plombier.jpg" alt="Plombierà Paris" title="Notre équipe"&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="page-nav">
+            <a href="securite.html">← 🔴 Sécurité</a>
+            <a href="prix.html">💰 Prix - Comment facturer →</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Guide Web Dev</h3>
+                <p>Bien référencé = Plus de clients!</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Guide Web Dev</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

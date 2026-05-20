@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS - Guide Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🚀 GuideWebDev</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="html-css.html" class="active">HTML/CSS</a></li>
+                <li><a href="php.html">PHP</a></li>
+                <li><a href="git.html">Git</a></li>
+                <li><a href="hebergement.html">Hébergement</a></li>
+                <li><a href="ia.html">🤖 IA</a></li>
+                <li><a href="securite.html" class="danger-link">🔴 Sécurité</a></li>
+                <li><a href="seo.html">SEO</a></li>
+                <li><a href="prix.html">💰 Prix</a></li>
+                <li><a href="exemples.html">📸 Exemples</a></li>
+                <li><a href="contact.html">📱 Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Accueil</a> <span>›</span> HTML & CSS
+    </div>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>📝 HTML & CSS</h1>
+        <p>Les bases du développement web : la structure et le style d'une page</p>
+    </header>
+
+    <main class="container">
+        <!-- Introduction -->
+        <section class="content-section">
+            <h2>Qu'est-ce que HTML et CSS ?</h2>
+            <p><strong>HTML</strong> (HyperText Markup Language) est le squelette de votre page web. Il définit la structure et le contenu.</p>
+            <p><strong>CSS</strong> (Cascading Style Sheets) est le style : les couleurs, les polices, la mise en page.</p>
+            
+            <div class="info-box">
+                <h4>💡 Analogie</h4>
+                <p>Si une maison était un site web :</p>
+                <ul>
+                    <li><strong>HTML</strong> = Les murs, les pièces, la structure</li>
+                    <li><strong>CSS</strong> = La peinture, les meubles, la décoration</li>
+                    <li><strong>JavaScript</strong> = L'électricité, les interrupteurs, les fonctions</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- HTML Basics -->
+        <section class="content-section">
+            <h2>2.1 HTML : La Structure</h2>
+            <p>Voici un exemple de page HTML simple (15 lignes maximum) :</p>
+            
+            <div class="code-block">
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Mon Super Site&lt;/title&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Mon Entreprise&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;a href="#accueil"&gt;Accueil&lt;/a&gt;
+            &lt;a href="#services"&gt;Services&lt;/a&gt;
+            &lt;a href="#contact"&gt;Contact&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+        &lt;section id="accueil"&gt;
+            &lt;h2&gt;Bienvenue!&lt;/h2&gt;
+            &lt;p&gt;Voici ma super entreprise...&lt;/p&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="services"&gt;
+            &lt;h2&gt;Mes Services&lt;/h2&gt;
+            &lt;p&gt;Service 1, Service 2, Service 3&lt;/p&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="contact"&gt;
+            &lt;h2&gt;Me Contacter&lt;/h2&gt;
+            &lt;p&gt;Email: mon@email.fr&lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;© 2024 Mon Entreprise&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+
+            <h3>Les balises principales :</h3>
+            <table>
+                <tr>
+                    <th>Balise</th>
+                    <th>Description</th>
+                    <th>Exemple</th>
+                </tr>
+                <tr>
+                    <td><code>&lt;header&gt;</code></td>
+                    <td>L'en-tête de la page</td>
+                    <td>Logo, menu</td>
+                </tr>
+                <tr>
+                    <td><code>&lt;nav&gt;</code></td>
+                    <td>La navigation</td>
+                    <td>Liens du menu</td>
+                </tr>
+                <tr>
+                    <td><code>&lt;main&gt;</code></td>
+                    <td>Contenu principal</td>
+                    <td>Le corps de la page</td>
+                </tr>
+                <tr>
+                    <td><code>&lt;section&gt;</code></td>
+                    <td>Une section</td>
+                    <td>Groupe de contenu</td>
+                </tr>
+                <tr>
+                    <td><code>&lt;footer&gt;</code></td>
+                    <td>Pied de page</td>
+                    <td>Copyright, mentions légales</td>
+                </tr>
+                <tr>
+                    <td><code>&lt;h1&gt;</code> à <code>&lt;h6&gt;</code></td>
+                    <td>Titres</td>
+                    <td>h1 = plus grand</td>
+                </tr>
+                <tr>
+                    <td><code>&lt;p&gt;</code></td>
+                    <td>Paragraphe</td>
+                    <td>Texte normal</td>
+                </tr>
+                <tr>
+                    <td><code>&lt;a&gt;</code></td>
+                    <td>Lien hypertexte</td>
+                    <td><code>href="page.html"</code></td>
+                </tr>
+                <tr>
+                    <td><code>&lt;img&gt;</code></td>
+                    <td>Image</td>
+                    <td><code>src="photo.jpg"</code></td>
+                </tr>
+                <tr>
+                    <td><code>&lt;div&gt;</code></td>
+                    <td>Bloc générique</td>
+                    <td>Conteneur</td>
+                </tr>
+            </table>
+
+            <div class="warning-box">
+                <h4>⚠️ Important</h4>
+                <ul>
+                    <li>Chaque page doit avoir un <strong>unique</strong> <code>&lt;h1&gt;</code></li>
+                    <li>Tous les textes doivent être dans des balises (<code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>, etc.)</li>
+                    <li>Les images doivent avoir un attribut <code>alt</code> (obligatoire pour le SEO!)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CSS Basics -->
+        <section class="content-section">
+            <h2>2.2 CSS : Le Style</h2>
+            <p>Voici un exemple de CSS simple (3 lignes pour commencer!) :</p>
+            
+            <div class="code-block">
+                <pre><code>/* style.css - Le minimum vital */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+footer {
+    background: #34495e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}</code></pre>
+            </div>
+
+            <h3>Les propriétés CSS essentielles :</h3>
+            <table>
+                <tr>
+                    <th>Propriété</th>
+                    <th>Description</th>
+                    <th>Exemple</th>
+                </tr>
+                <tr>
+                    <td><code>color</code></td>
+                    <td>Couleur du texte</td>
+                    <td><code>color: blue;</code></td>
+                </tr>
+                <tr>
+                    <td><code>background</code></td>
+                    <td>Couleur de fond</td>
+                    <td><code>background: #f0f0f0;</code></td>
+                </tr>
+                <tr>
+                    <td><code>padding</code></td>
+                    <td>Espace INTÉRIEUR</td>
+                    <td><code>padding: 20px;</code></td>
+                </tr>
+                <tr>
+                    <td><code>margin</code></td>
+                    <td>Espace EXTÉRIEUR</td>
+                    <td><code>margin: 10px;</code></td>
+                </tr>
+                <tr>
+                    <td><code>font-size</code></td>
+                    <td>Taille du texte</td>
+                    <td><code>font-size: 16px;</code></td>
+                </tr>
+                <tr>
+                    <td><code>text-align</code></td>
+                    <td>Alignement du texte</td>
+                    <td><code>text-align: center;</code></td>
+                </tr>
+                <tr>
+                    <td><code>border</code></td>
+                    <td>Bordure</td>
+                    <td><code>border: 1px solid black;</code></td>
+                </tr>
+                <tr>
+                    <td><code>border-radius</code></td>
+                    <td>Bordures arrondies</td>
+                    <td><code>border-radius: 8px;</code></td>
+                </tr>
+                <tr>
+                    <td><code>box-shadow</code></td>
+                    <td>Ombre</td>
+                    <td><code>box-shadow: 0 4px 6px rgba(0,0,0,0.1);</code></td>
+                </tr>
+                <tr>
+                    <td><code>display</code></td>
+                    <td>Type d'affichage</td>
+                    <td><code>display: flex;</code></td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Architecture d'un site -->
+        <section class="content-section">
+            <h2>3. Architecture d'un Site Web</h2>
+            
+            <h3>3.1 HEADER (En-tête)</h3>
+            <p>C'est la <strong>première chose</strong> que les visiteurs voient. Il contient :</p>
+            <ul>
+                <li>Le logo ou nom de l'entreprise</li>
+                <li>Le menu de navigation</li>
+                <li>Eventuellement un bouton d'appel à l'action</li>
+            </ul>
+            
+            <div class="code-block">
+                <pre><code>&lt;header&gt;
+    &lt;div class="logo"&gt;
+        &lt;img src="logo.png" alt="Mon Logo"&gt;
+    &lt;/div&gt;
+    &lt;nav&gt;
+        &lt;a href="index.html"&gt;Accueil&lt;/a&gt;
+        &lt;a href="services.html"&gt;Services&lt;/a&gt;
+        &lt;a href="realisations.html"&gt;Réalisations&lt;/a&gt;
+        &lt;a href="contact.html"&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;</code></pre>
+            </div>
+
+            <h3>3.2 FOOTER (Pied de page)</h3>
+            <p>C'est la <strong>dernière chose</strong>. Obligatoirement :</p>
+            <ul>
+                <li>Copyright © 2024 [Nom]</li>
+                <li><strong>Mentions légales</strong> (obligatoire!)</li>
+                <li>Politique de confidentialité</li>
+                <li>Liens vers les réseaux sociaux</li>
+            </ul>
+            
+            <div class="code-block">
+                <pre><code>&lt;footer&gt;
+    &lt;div class="mentions-legales"&gt;
+        &lt;a href="mentions-legales.html"&gt;Mentions légales&lt;/a&gt;
+    &lt;/div&gt;
+    &lt;div class="reseaux"&gt;
+        &lt;a href="https://instagram.com/moncompte"&gt;Instagram&lt;/a&gt;
+    &lt;/div&gt;
+    &lt;p&gt;© 2024 Mon Entreprise - Tous droits réservés&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+            </div>
+
+            <h3>3.3 MAIN (Contenu principal)</h3>
+            <p>C'est là où vous mettez :</p>
+            <ul>
+                <li>La présentation / "À propos"</li>
+                <li>Les services</li>
+                <li>Le portfolio / Réalisations</li>
+                <li>Les témoignages clients</li>
+                <li>Le formulaire de contact</li>
+            </ul>
+
+            <div class="info-box">
+                <h4>💡 Structure finale</h4>
+                <pre><code>&lt;body&gt;
+    &lt;header&gt;
+        &lt;!-- Logo + Menu --&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;section id="accueil"&gt;
+            &lt;!-- Hero + Présentation --&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="services"&gt;
+            &lt;!-- Liste des services --&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="contact"&gt;
+            &lt;!-- Formulaire --&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;!-- Copyright + Mentions légales --&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Exercice -->
+        <section class="content-section">
+            <h2>4. Exercice Pratique</h2>
+            <p><strong>Objectif :</strong> Créer une page HTML complète avec header, main et footer</p>
+            
+            <div class="success-box">
+                <h4>✅ Étapes à suivre :</h4>
+                <ol>
+                    <li>Créer un nouveau fichier <code>index.html</code></li>
+                    <li>Copier la structure HTML de base</li>
+                    <li>Ajouter un header avec logo et menu</li>
+                    <li>Ajouter 3 sections dans le main</li>
+                    <li>Ajouter un footer avec copyright</li>
+                    <li>Créer un fichier <code>style.css</code> et le lier</li>
+                    <li>Ouvrir le fichier dans un navigateur pour tester</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="page-nav">
+            <a href="index.html">← Accueil</a>
+            <a href="php.html">PHP - Le langage serveur →</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Guide Web Dev</h3>
+                <p>Un guide complet pour apprendre à créer et vendre des sites vitrines.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="html-css.html">HTML/CSS</a></li>
+                    <li><a href="php.html">PHP</a></li>
+                    <li><a href="securite.html">Sécurité</a></li>
+                    <li><a href="prix.html">Prix</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Une question ? N'hésite pas !</p>
+                <a href="contact.html" class="btn btn-small">Me Contacter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Guide Web Dev - Créé pour les camarades de classe</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

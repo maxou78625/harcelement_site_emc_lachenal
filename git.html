@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git & GitHub - Guide Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🚀 GuideWebDev</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="html-css.html">HTML/CSS</a></li>
+                <li><a href="php.html">PHP</a></li>
+                <li><a href="git.html" class="active">Git</a></li>
+                <li><a href="hebergement.html">Hébergement</a></li>
+                <li><a href="ia.html">🤖 IA</a></li>
+                <li><a href="securite.html" class="danger-link">🔴 Sécurité</a></li>
+                <li><a href="seo.html">SEO</a></li>
+                <li><a href="prix.html">💰 Prix</a></li>
+                <li><a href="exemples.html">📸 Exemples</a></li>
+                <li><a href="contact.html">📱 Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Accueil</a> <span>›</span> Git & GitHub
+    </div>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>📦 Git & GitHub</h1>
+        <p>Le versionnement du code - essentiel pour tout développeur professionnel !</p>
+    </header>
+
+    <main class="container">
+        <!-- Introduction -->
+        <section class="content-section">
+            <h2>1. Qu'est-ce que Git ?</h2>
+            <p><strong>Git</strong> est un système de gestion de versions. Il permet de :</p>
+            <ul>
+                <li>Sauvegarder chaque modification de votre code</li>
+                <li>Revenir en arrière si quelque chose ne fonctionne plus</li>
+                <li>Travailler à plusieurs sur le même projet</li>
+                <li>Avoir un historique complet de vos changements</li>
+            </ul>
+            
+            <div class="warning-box">
+                <h4>⚠️ Important</h4>
+                <p><strong>Sans Git, tu n'es PAS un développeur professionnel !</strong> C'est la norme dans l'industrie.</p>
+            </div>
+        </section>
+
+        <!-- Commandes de base -->
+        <section class="content-section">
+            <h2>2. Les Commandes Essentielles</h2>
+            
+            <h3>Initialiser un projet :</h3>
+            <div class="code-block">
+                <pre><code># Créer un nouveau dépôt Git
+git init
+
+# Ajouter tous les fichiers
+git add .
+
+# Faire un "snapshot" (commit)
+git commit -m "Mon premier commit"</code></pre>
+            </div>
+
+            <h3>Vérifier l'état :</h3>
+            <div class="code-block">
+                <pre><code># Voir le statut
+git status
+
+# Voir l'historique
+git log
+
+# Voir les différences
+git diff</code></pre>
+            </div>
+
+            <h3>Les branches :</h3>
+            <div class="code-block">
+                <pre><code># Créer une branche
+git branch ma-branche
+
+# Changer de branche
+git checkout ma-branche
+
+# Créer ET changer de branche
+git checkout -b nouvelle-branche
+
+# Fusionner une branche
+git merge ma-branche
+
+# Supprimer une branche
+git branch -d ma-branche</code></pre>
+            </div>
+        </section>
+
+        <!-- GitHub -->
+        <section class="content-section">
+            <h2>3. GitHub - Le Cloud pour ton Code</h2>
+            <p><strong>GitHub</strong> c'est comme "Google Drive" mais pour le code. C'est un hébergement cloud pour vos dépôts Git.</p>
+            
+            <h3>Créer un compte GitHub :</h3>
+            <ol>
+                <li>Va sur <a href="https://github.com" target="_blank">github.com</a></li>
+                <li>Crée un compte gratuit</li>
+                <li>Valide ton email</li>
+            </ol>
+
+            <h3>Créer un nouveau dépôt :</h3>
+            <ol>
+                <li>Clique sur le bouton <strong>"+"</strong> en haut à droite</li>
+                <li>Choisis <strong>"New repository"</strong></li>
+                <li>Donne un nom (ex: "mon-site-vitrine")</li>
+                <li>Choisis <strong>Public</strong> ou <strong>Private</strong></li>
+                <li>Clique <strong>"Create repository"</strong></li>
+            </ol>
+
+            <h3>Pousser son code vers GitHub :</h3>
+            <div class="code-block">
+                <pre><code># Dans ton projet
+cd mon-site
+git init
+git add .
+git commit -m "Premier commit"
+
+# Lier à GitHub (remplace par ton URL)
+git remote add origin https://github.com/ton-pseudo/ton-repo.git
+
+# Pousser vers GitHub
+git push -u origin main</code></pre>
+            </div>
+        </section>
+
+        <!-- Travailler avec GitHub -->
+        <section class="content-section">
+            <h2>4. Le Workflow de Travail</h2>
+            
+            <h3>Branches principales :</h3>
+            <ul>
+                <li><strong>main</strong> (ou master) = la version de production</li>
+                <li><strong>develop</strong> = la version de développement</li>
+                <li><strong>feature/*</strong> = nouvelles fonctionnalités</li>
+                <li><strong>fix/*</strong> = corrections de bugs</li>
+            </ul>
+
+            <h3>Cycle de travail :</h3>
+            <div class="code-block">
+                <pre><code># 1. Mettre à jour sa branche principale
+git checkout main
+git pull origin main
+
+# 2. Créer une branche pour bosser
+git checkout -b feature/ma-nouvelle-page
+
+# 3. Faire ses modifications
+# ... coder ...
+
+# 4. Sauvegarder
+git add .
+git commit -m "Ajout de la page services"
+
+# 5. Pousser sur GitHub
+git push origin feature/ma-nouvelle-page
+
+# 6. Créer une Pull Request sur GitHub</code></pre>
+            </div>
+        </section>
+
+        <!-- Pourquoi utiliser Git -->
+        <section class="content-section">
+            <h2>5. POURQUOI c'est Important ?</h2>
+            
+            <div class="features-grid">
+                <div class="feature">
+                    <span class="feature-icon">🛡️</span>
+                    <h3>Sécurité</h3>
+                    <p>Si tu casses ton site, tu peux revenir en arrière</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💼</span>
+                    <h3>Professionnalisme</h3>
+                    <p>Les clients adorent voir que vous utilisez Git</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">👥</span>
+                    <h3>Travail d'équipe</h3>
+                    <p>Si vous bossez à plusieurs sur le même projet</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">📁</span>
+                    <h3>Portfolio</h3>
+                    <p>Vous pouvez montrer votre code sur GitHub!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bonnes pratiques -->
+        <section class="content-section">
+            <h2>6. Bonnes Pratiques</h2>
+            
+            <ul class="success-list">
+                <li>Faire des <strong>commits réguliers</strong> (pas un seul mega commit)</li>
+                <li>Écrire des <strong>messages de commit clairs</strong></li>
+                <li>Créer une <strong>branche</strong> pour chaque fonctionnalité</li>
+                <li>Tester avant de merger</li>
+                <li>Ne jamais commiter de mots de passe ou clés API !</li>
+            </ul>
+
+            <div class="danger-box">
+                <h4>🚨 NE JAMAIS FAIRE</h4>
+                <ul>
+                    <li>Committer des fichiers avec des mots de passe</li>
+                    <li>Pousser sur main directement (utiliser des Pull Requests)</li>
+                    <li>Ignorer le fichier .gitignore</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Exercice -->
+        <section class="content-section">
+            <h2>7. Exercice Pratique</h2>
+            <p><strong>Objectif :</strong> Créer un dépôt GitHub pour votre premier projet</p>
+            
+            <div class="success-box">
+                <h4>✅ Étapes :</h4>
+                <ol>
+                    <li>Créer un compte GitHub</li>
+                    <li>Créer un nouveau dépôt</li>
+                    <li>Initialiser Git dans un projet existant</li>
+                    <li>Faire un premier commit</li>
+                    <li>Pousser vers GitHub</li>
+                    <li>Explorer l'interface GitHub</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="page-nav">
+            <a href="php.html">← PHP</a>
+            <a href="hebergement.html">Hébergement - Mettre en ligne →</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Guide Web Dev</h3>
+                <p>Un guide complet pour apprendre à créer et vendre des sites vitrines.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="html-css.html">HTML/CSS</a></li>
+                    <li><a href="php.html">PHP</a></li>
+                    <li><a href="securite.html">Sécurité</a></li>
+                    <li><a href="prix.html">Prix</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Une question ? N'hésite pas !</p>
+                <a href="contact.html" class="btn btn-small">Me Contacter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Guide Web Dev</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

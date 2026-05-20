@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hébergement - Guide Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🚀 GuideWebDev</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="html-css.html">HTML/CSS</a></li>
+                <li><a href="php.html">PHP</a></li>
+                <li><a href="git.html">Git</a></li>
+                <li><a href="hebergement.html" class="active">Hébergement</a></li>
+                <li><a href="ia.html">🤖 IA</a></li>
+                <li><a href="securite.html" class="danger-link">🔴 Sécurité</a></li>
+                <li><a href="seo.html">SEO</a></li>
+                <li><a href="prix.html">💰 Prix</a></li>
+                <li><a href="exemples.html">📸 Exemples</a></li>
+                <li><a href="contact.html">📱 Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Accueil</a> <span>›</span> Hébergement
+    </div>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>🌐 Hébergement Web</h1>
+        <p>Comment mettre son site en ligne : InfinityFree, Infomaniak, Netlify</p>
+    </header>
+
+    <main class="container">
+        <!-- Introduction -->
+        <section class="content-section">
+            <h2>1. Qu'est-ce que l'Hébergement Web ?</h2>
+            <p>L'<strong>hébergement web</strong> c'est l'espace disque où votre site est stocké. C'est comme un ordinateur allumé 24h/24 qui sert vos pages aux visiteurs.</p>
+            
+            <div class="info-box">
+                <h4>💡 Analogie</h4>
+                <p>Si votre site est une maison :</p>
+                <ul>
+                    <li><strong>Hébergement</strong> = le terrain où la maison est construite</li>
+                    <li><strong>Nom de domaine</strong> = l'adresse de la maison (ex: monsite.fr)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Comparatif -->
+        <section class="content-section">
+            <h2>2. Tableau Comparatif</h2>
+            
+            <table>
+                <tr>
+                    <th>Hébergeur</th>
+                    <th>Prix</th>
+                    <th>PHP</th>
+                    <th>MySQL</th>
+                    <th>Domaine Gratuit</th>
+                    <th>SSL/HTTPS</th>
+                    <th>Recommandation</th>
+                </tr>
+                <tr>
+                    <td><strong>InfinityFree</strong></td>
+                    <td>Gratuit ✅</td>
+                    <td>✅</td>
+                    <td>✅</td>
+                    <td>.epizy.com</td>
+                    <td>❌</td>
+                    <td>Débutant</td>
+                </tr>
+                <tr>
+                    <td><strong>Infomaniak</strong></td>
+                    <td>~5€/mois</td>
+                    <td>✅</td>
+                    <td>✅</td>
+                    <td>.infomaniak.com</td>
+                    <td>✅</td>
+                    <td>⭐ Recommandé</td>
+                </tr>
+                <tr>
+                    <td><strong>Netlify</strong></td>
+                    <td>Gratuit ✅</td>
+                    <td>❌</td>
+                    <td>❌</td>
+                    <td>.netlify.app</td>
+                    <td>✅</td>
+                    <td>Statiques</td>
+                </tr>
+                <tr>
+                    <td><strong>OVH</strong></td>
+                    <td>~5€/mois</td>
+                    <td>✅</td>
+                    <td>✅</td>
+                    <td>❌</td>
+                    <td>✅</td>
+                    <td>Pro</td>
+                </tr>
+                <tr>
+                    <td><strong>Hostinger</strong></td>
+                    <td>~2€/mois</td>
+                    <td>✅</td>
+                    <td>✅</td>
+                    <td>✅</td>
+                    <td>✅</td>
+                    <td>Budget</td>
+                </tr>
+            </table>
+
+            <div class="warning-box">
+                <h4>⚠️ Attention à Netlify</h4>
+                <p><strong>Netlify = seulement HTML/CSS/JS!</strong> Pas de PHP, donc pas de formulaire dynamique. À utiliser uniquement pour des sites statiques.</p>
+            </div>
+        </section>
+
+        <!-- InfinityFree -->
+        <section class="content-section">
+            <h2>3. InfinityFree (Gratuit - Pour Débuter)</h2>
+            
+            <h3>Avantages :</h3>
+            <ul class="success-list">
+                <li>✅ 100% Gratuit</li>
+                <li>✅ PHP 8.x inclus</li>
+                <li>✅ Base de données MySQL</li>
+                <li>✅ Nom de domaine gratuit (.epizy.com)</li>
+                <li>✅ Pas de publicité</li>
+            </ul>
+
+            <h3>Inconvénients :</h3>
+            <ul class="danger-list">
+                <li>❌ Serveurs parfois lents</li>
+                <li>❌ Pas de support officiel</li>
+                <li>❌ Pas de SSL automatique (HTTP seulement)</li>
+                <li>❌ Sometimes the service goes down</li>
+            </ul>
+
+            <h3>Comment l'utiliser :</h3>
+            <ol>
+                <li>Va sur <strong>infinityfree.net</strong></li>
+                <li>Crée un compte gratuit</li>
+                <li>Clique <strong>"Create Account"</strong></li>
+                <li>Valide ton email</li>
+                <li>Crée un nouveau site (<strong>"Create Website"</strong>)</li>
+                <li>Choisis un sous-domaine (ex: mon-super-site.epizy.com)</li>
+            </ol>
+
+            <h3>Uploader ses fichiers :</h3>
+            <p>Deux méthodes possibles :</p>
+            
+            <h4>Méthode 1 : FileManager (interface web)</h4>
+            <ol>
+                <li>Va dans <strong>"File Manager"</strong></li>
+                <li>Ouvre le dossier <strong>"htdocs"</strong></li>
+                <li>Upload tes fichiers PHP/HTML/CSS</li>
+            </ol>
+
+            <h4>Méthode 2 : FTP (FileZilla)</h4>
+            <div class="code-block">
+                <pre><code>Hôte: ftpupload.net
+Utilisateur: Ton email
+Mot de passe: Ton mot de passe
+Port: 21</code></pre>
+            </div>
+        </section>
+
+        <!-- Infomaniak -->
+        <section class="content-section">
+            <h2>4. Infomaniak (Payant - Recommandé)</h2>
+            
+            <h3>Avantages :</h3>
+            <ul class="success-list">
+                <li>✅ Serveurs très rapides (Suisse!)</li>
+                <li>✅ Support excellent</li>
+                <li>✅ PHP 8.x moderne</li>
+                <li>✅ SSL gratuit (HTTPS automatique)</li>
+                <li>✅ <strong>RGPD compliant</strong> (données en Suisse)</li>
+                <li>✅ Domaine .fr gratuit la 1ère année</li>
+            </ul>
+
+            <h3>Inconvénients :</h3>
+            <ul class="danger-list">
+                <li>❌ Payant (~5€/mois)</li>
+            </ul>
+
+            <h3>Prix :</h3>
+            <table>
+                <tr>
+                    <th>Offre</th>
+                    <th>Prix</th>
+                    <th>Inclut</th>
+                </tr>
+                <tr>
+                    <td>Starter</td>
+                    <td>~5€/mois</td>
+                    <td>1 site, 10Go SSD, PHP, MySQL</td>
+                </tr>
+                <tr>
+                    <td>Performance</td>
+                    <td>~10€/mois</td>
+                    <td> Sites illimités, 100Go SSD, SSL premium</td>
+                </tr>
+            </table>
+
+            <h3>Comment l'utiliser :</h3>
+            <ol>
+                <li>Va sur <strong>infomaniak.com</strong></li>
+                <li>Crée un compte</li>
+                <li>Commande un hébergement</li>
+                <li>Choisis un domaine ou transferencia un existant</li>
+                <li>Configure PHP et SSL depuis le panel</li>
+            </ol>
+        </section>
+
+        <!-- Netlify -->
+        <section class="content-section">
+            <h2>5. Netlify (Gratuit - Sites Statiques)</h2>
+            
+            <h3>Avantages :</h3>
+            <ul class="success-list">
+                <li>✅ 100% Gratuit</li>
+                <li>✅ Déploiement automatique depuis GitHub</li>
+                <li>✅ SSL gratuit</li>
+                <li>✅ Très rapide (CDN global)</li>
+                <li>✅ Fonctions serverless</li>
+            </ul>
+
+            <h3>Inconvénients :</h3>
+            <ul class="danger-list">
+                <li>❌ <strong>PAS DE PHP!</strong></li>
+                <li>❌ Pas de base de données MySQL</li>
+                <li>❌ Pas de formulaire dynamique</li>
+            </ul>
+
+            <div class="danger-box">
+                <h4>🚨 IMPORTANT</h4>
+                <p>Netlify ne prend QUE les sites statiques (HTML/CSS/JS pur). Pour un site vitrine avec formulaire PHP, utilisez <strong>InfinityFree</strong> ou <strong>Infomaniak</strong>.</p>
+            </div>
+
+            <h3>Déployer sur Netlify :</h3>
+            <ol>
+                <li>Va sur <strong>netlify.com</strong></li>
+                <li>Connecte avec GitHub</li>
+                <li>Choisis "Add new site" → "Import an existing project"</li>
+                <li>Sélectionne ton dépôt GitHub</li>
+                <li>Netlify deploy automatiquement!</li>
+            </ol>
+        </section>
+
+        <!-- FTP vs SSH -->
+        <section class="content-section">
+            <h2>6. FTP et SSH : Mettre son Site en Ligne</h2>
+            
+            <h3>6.1 FTP (File Transfer Protocol)</h3>
+            <p>C'est la méthode la plus simple pour uploader vos fichiers.</p>
+            
+            <h4>FileZilla (gratuit) :</h4>
+            <ol>
+                <li>Télécharge <strong>FileZilla</strong></li>
+                <li>Ouvre le logiciel</li>
+                <li>Entre les identifiants FTP</li>
+                <li>Glisse-dépose tes fichiers</li>
+            </ol>
+
+            <div class="code-block">
+                <pre><code>// Identifiants FTP (exemple InfinityFree)
+Hôte: ftpupload.net
+Utilisateur: u123456789
+Mot de passe: ********
+Port: 21</code></pre>
+            </div>
+
+            <h3>6.2 SSH (Secure Shell)</h3>
+            <p>Pour se connecter directement au serveur et exécuter des commandes.</p>
+            
+            <div class="code-block">
+                <pre><code># Se connecter au serveur
+ssh utilisateur@serveur.com
+
+# Naviguer dans les dossiers
+cd /var/www/html
+ls -la
+
+# Voir les erreurs PHP
+tail -f /var/log/apache2/error.log
+
+# Mettre à jour le site via Git
+git pull origin main</code></pre>
+            </div>
+
+            <div class="danger-box">
+                <h4>🚨 SÉCURITÉ</h4>
+                <ul>
+                    <li><strong>NE JAMAIS</strong> donner son mot de passe SSH!</li>
+                    <li>Utiliser des clés SSH (plus sûr)</li>
+                    <li>Créer un utilisateur avec peu de droits si tu donnes un accès</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Nom de domaine -->
+        <section class="content-section">
+            <h2>7. Le Nom de Domaine</h2>
+            <p>Le nom de domaine c'est l'adresse de votre site (ex: monsite.fr).</p>
+            
+            <h3>Où acheter un domaine :</h3>
+            <table>
+                <tr>
+                    <th>Registrar</th>
+                    <th>Prix .fr</th>
+                    <th>Prix .com</th>
+                </tr>
+                <tr>
+                    <td>OVH</td>
+                    <td>~5€/an</td>
+                    <td>~10€/an</td>
+                </tr>
+                <tr>
+                    <td>GoDaddy</td>
+                    <td>~8€/an</td>
+                    <td>~12€/an</td>
+                </tr>
+                <tr>
+                    <td>Namecheap</td>
+                    <td>~7€/an</td>
+                    <td>~9€/an</td>
+                </tr>
+                <tr>
+                    <td>Infomaniak</td>
+                    <td>~5€/an</td>
+                    <td>~10€/an</td>
+                </tr>
+            </table>
+
+            <div class="info-box">
+                <h4>💡 Conseil</h4>
+                <p>Infomaniak offre souvent le .fr gratuit la première année avec l'hébergement!</p>
+            </div>
+        </section>
+
+        <!-- Exercice -->
+        <section class="content-section">
+            <h2>8. Exercice Pratique</h2>
+            <p><strong>Objectif :</strong> Mettre son site en ligne</p>
+            
+            <div class="success-box">
+                <h4>✅ Étapes :</h4>
+                <ol>
+                    <li>Créer un compte InfinityFree</li>
+                    <li>Créer un nouveau site</li>
+                    <li>Uploader ses fichiers via FileManager</li>
+                    <li>Tester le site en ligne</li>
+                    <li>(Optionnel) Acheter un nom de domaine</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="page-nav">
+            <a href="git.html">← Git</a>
+            <a href="ia.html">🤖 IA - Quel outil utiliser →</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Guide Web Dev</h3>
+                <p>Un guide complet.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="html-css.html">HTML/CSS</a></li>
+                    <li><a href="php.html">PHP</a></li>
+                    <li><a href="securite.html">Sécurité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <a href="contact.html" class="btn btn-small">Me Contacter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Guide Web Dev</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

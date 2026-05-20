@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'IA - Guide Web Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🚀 GuideWebDev</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="html-css.html">HTML/CSS</a></li>
+                <li><a href="php.html">PHP</a></li>
+                <li><a href="git.html">Git</a></li>
+                <li><a href="hebergement.html">Hébergement</a></li>
+                <li><a href="ia.html" class="active">🤖 IA</a></li>
+                <li><a href="securite.html" class="danger-link">🔴 Sécurité</a></li>
+                <li><a href="seo.html">SEO</a></li>
+                <li><a href="prix.html">💰 Prix</a></li>
+                <li><a href="exemples.html">📸 Exemples</a></li>
+                <li><a href="contact.html">📱 Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Accueil</a> <span>›</span> Intelligence Artificielle
+    </div>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>🤖 L'Intelligence Artificielle</h1>
+        <p>Quel outil IA utiliser et quand ? ChatGPT, Mistral, Gemini...</p>
+    </header>
+
+    <main class="container">
+        <!-- Introduction -->
+        <section class="content-section">
+            <h2>1. Pourquoi utiliser l'IA ?</h2>
+            <p>L'<strong>IA</strong> peut vous aider à :</p>
+            <ul>
+                <li>Générer du code plus rapidement</li>
+                <li>Rédiger du texte (présentation, articles)</li>
+                <li>Trouver des idées</li>
+                <li>Déboguer du code</li>
+                <li>Apprendre de nouvelles technologies</li>
+            </ul>
+            
+            <div class="warning-box">
+                <h4>⚠️ Important</h4>
+                <p>L'IA est un <strong>assistant</strong>, pas un remplacement. Vous devez toujours comprendre le code généré et le vérifier!</p>
+            </div>
+        </section>
+
+        <!-- Comparatif -->
+        <section class="content-section">
+            <h2>2. Tableau Comparatif des IA</h2>
+            
+            <table>
+                <tr>
+                    <th>IA</th>
+                    <th>Usage principal</th>
+                    <th>Prix</th>
+                    <th>RGPD</th>
+                    <th>Français</th>
+                    <th>Meilleur pour</th>
+                </tr>
+                <tr>
+                    <td><strong>ChatGPT</strong></td>
+                    <td>Tout faire</td>
+                    <td>Freemium</td>
+                    <td>❌ US</td>
+                    <td>✅</td>
+                    <td>Généraliste</td>
+                </tr>
+                <tr>
+                    <td><strong>Mistral (Le Chat)</strong></td>
+                    <td>Code + Français</td>
+                    <td>Gratuit</td>
+                    <td>✅ FR</td>
+                    <td>✅</td>
+                    <td>Code RGPD</td>
+                </tr>
+                <tr>
+                    <td><strong>Gemini</strong></td>
+                    <td>Recherche + Code</td>
+                    <td>Gratuit</td>
+                    <td>❌ US</td>
+                    <td>✅</td>
+                    <td>Recherche</td>
+                </tr>
+                <tr>
+                    <td><strong>Claude</strong></td>
+                    <td>Code + Analyse</td>
+                    <td>Freemium</td>
+                    <td>❌ US</td>
+                    <td>✅</td>
+                    <td>Code propre</td>
+                </tr>
+            </table>
+
+            <div class="info-box">
+                <h4>💡 Mon conseil</h4>
+                <ul>
+                    <li>Pour du code commercial → <strong>Mistral</strong> (RGPD, données en France)</li>
+                    <li>Pour apprendre/explorer → <strong>ChatGPT</strong></li>
+                    <li>Pour du code propre → <strong>Claude</strong></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ChatGPT -->
+        <section class="content-section">
+            <h2>3. ChatGPT</h2>
+            <p><strong>ChatGPT</strong> d'OpenAI est l'IA la plus connue. Elle est excellente pour tout type de tâche.</p>
+            
+            <h3>Avantages :</h3>
+            <ul class="success-list">
+                <li>✅ Très polyvalente</li>
+                <li>✅ Bonne pour apprendre</li>
+                <li>✅ Version gratuite correcte</li>
+                <li>✅ Grande communauté</li>
+            </ul>
+
+            <h3>Inconvénients :</h3>
+            <ul class="danger-list">
+                <li>❌ Données stockées aux USA</li>
+                <li>❌ Peut parfois générer du code错误的</li>
+            </ul>
+
+            <h3>Exemple de prompt efficace :</h3>
+            <div class="code-block">
+                <pre><code>Mauvais prompt:
+"Créer un site web"
+
+Bon prompt:
+"Je veux créer un site vitrine pour un plombier.
+Il doit avoir:
+- Une page d'accueil avec hero image
+- Une page services (dépannage, installation, entretiens)
+- Une page contact avec formulaire PHP
+- Design professionnel, couleurs bleu/blanc
+- Code en PHP avec structure propre
+- Responsive (mobile)
+Merci!"</code></pre>
+            </div>
+        </section>
+
+        <!-- Mistral -->
+        <section class="content-section">
+            <h2>4. Mistral (Le Chat)</h2>
+            <p><strong>Mistral AI</strong> est une entreprise française. C'est le meilleur choix pour un usage commercial en Europe!</p>
+            
+            <h3>Avantages :</h3>
+            <ul class="success-list">
+                <li>✅ <strong>RGPD compliant</strong> (données en France!)</li>
+                <li>✅ Gratuit</li>
+                <li>✅ Excellent pour coder en français</li>
+                <li>✅ Français natif</li>
+            </ul>
+
+            <h3>Inconvénients :</h3>
+            <ul class="danger-list">
+                <li>❌ Moins connu que ChatGPT</li>
+                <li>❌ Communauté plus petite</li>
+            </ul>
+
+            <h3>Comment l'utiliser :</h3>
+            <ol>
+                <li>Va sur <strong>chat.mistral.ai</strong></li>
+                <li>Crée un compte</li>
+                <li>Commence à chatter!</li>
+            </ol>
+        </section>
+
+        <!-- Gemini -->
+        <section class="content-section">
+            <h2>5. Gemini (Google)</h2>
+            <p><strong>Gemini</strong> est l'IA de Google. Elle est intégrée à la recherche Google.</p>
+            
+            <h3>Avantages :</h3>
+            <ul class="success-list">
+                <li>✅ Gratuit</li>
+                <li>✅ Intégré à Google</li>
+                <li>✅ Bon pour la recherche</li>
+            </ul>
+
+            <h3>Inconvénients :</h3>
+            <ul class="danger-list">
+                <li>❌ Données aux USA</li>
+                <li>❌ Pas le meilleur pour le code</li>
+            </ul>
+        </section>
+
+        <!-- Intégration API -->
+        <section class="content-section">
+            <h2>6. Intégrer l'IA dans son Site</h2>
+            <p>Vous pouvez intégrer l'IA directement dans votre site via une API.</p>
+            
+            <h3>API Mistral (RECOMMANDÉ pour RGPD) :</h3>
+            <div class="code-block">
+                <pre><code>&lt;?php
+// Mistral API - Données en France (RGPD!)
+
+// 1. Obtenir une clé API sur mistral.ai
+$api_key = "ton_api_key_mistral";
+
+// 2. Préparer la requête
+$ch = curl_init('https://api.mistral.ai/v1/chat/completions');
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode([
+    'model' => 'mistral-small-latest',
+    'messages' => [
+        ['role' => 'user', 'content' => 'Explique-moi comment réparer un robinets']
+    ]
+]));
+curl_setopt($ch, CURLOPT_HTTPHEADER, [
+    'Authorization: Bearer ' . $api_key,
+    'Content-Type: application/json'
+]);
+
+// 3. Récupérer la réponse
+$response = curl_exec($ch);
+$data = json_decode($response, true);
+echo $data['choices'][0]['message']['content'];
+?&gt;</code></pre>
+            </div>
+
+            <div class="danger-box">
+                <h4>🚨 SÉCURITÉ - TRÈS IMPORTANT</h4>
+                <ul>
+                    <li><strong>NE JAMAIS</strong> exposer ta clé API publiquement!</li>
+                    <li>Utilise des variables d'environnement</li>
+                    <li>Pour un site commercial : utilise <strong>Mistral</strong> (données en France)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Comment rester à jour -->
+        <section class="content-section">
+            <h2>7. Comment Rester à Jour</h2>
+            
+            <h3>Abonnez-vous à :</h3>
+            <ul>
+                <li>📺 <strong>TikTok</strong> : @devtheory, @coding_ads, @lesdevelopers</li>
+                <li>📺 <strong>YouTube</strong> : Grafikart, Les Teachers du Net</li>
+                <li>📱 <strong>LinkedIn</strong> : Suivez des devs pédagogues</li>
+                <li>📧 <strong>Newsletters</strong> : Dev.to, CSS-Tricks</li>
+                <li>💬 <strong>Discord</strong> : Les Developers Français</li>
+            </ul>
+        </section>
+
+        <!-- Exercice -->
+        <section class="content-section">
+            <h2>8. Exercice Pratique</h2>
+            <p><strong>Objectif :</strong> Utiliser l'IA pour générer du code</p>
+            
+            <div class="success-box">
+                <h4>✅ Étapes :</h4>
+                <ol>
+                    <li>Créer un compte ChatGPT ou Mistral</li>
+                    <li>Écrire un prompt détaillé pour un formulaire de contact</li>
+                    <li>Copier le code généré</li>
+                    <li>Le tester en local</li>
+                    <li>Vérifier et corriger si nécessaire</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="page-nav">
+            <a href="hebergement.html">← Hébergement</a>
+            <a href="securite.html">🔴 Sécurité - À lire impérativement →</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Guide Web Dev</h3>
+                <p>Un guide complet.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="html-css.html">HTML/CSS</a></li>
+                    <li><a href="php.html">PHP</a></li>
+                    <li><a href="securite.html">Sécurité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <a href="contact.html" class="btn btn-small">Me Contacter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Guide Web Dev</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
